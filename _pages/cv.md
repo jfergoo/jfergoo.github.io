@@ -8,7 +8,7 @@ show_title: false
 ---
 
 <br>
-<p><font style="color: rgb(181, 9, 172)">Experience</font></p>
+<p><font style="color: rgb(163, 57, 28)">Experience</font></p>
 
 - Visiting lecturer (2026)<br>
   _African Institute for Mathematical Sciences (AIMS), South Africa_<br>
@@ -35,7 +35,7 @@ show_title: false
   Developed computational models for ocean acoustic wave propagation
 
 <br>
-<p><font style="color: rgb(181, 9, 172)">Education</font></p>
+<p><font style="color: rgb(163, 57, 28)">Education</font></p>
 
 - Ph.D. in Earth System Science (2022) <br>_University of Zürich, Switzerland_ <br>Supervisor: Andreas Vieli<br>
 
@@ -45,6 +45,6 @@ show_title: false
   _University of Victoria, Canada_
 
 <br>
-<p><font style="color: rgb(181, 9, 172)">Methods and skills</font></p>
+<p><font style="color: rgb(163, 57, 28)">Methods and skills</font></p>
 
 - Numerical PDEs, dynamical systems and network analysis, scientific computing in Python and Matlab, inverse problems, computational neuroscience pipelines.
